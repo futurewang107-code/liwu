@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>给曲云霄的小小乐园</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 背景装饰层 -->
+  <div class="bg">
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
+    <div class="bubble b4"></div>
+    <div class="bubble b5"></div>
+    <div class="stars"></div>
+  </div>
+
+  <!-- 入口问答页面 -->
+  <main id="gate" class="gate">
+    <div class="card gate-card">
+      <div class="kawaii-face">
+        <span class="eye left"></span>
+        <span class="mouth"></span>
+        <span class="eye right"></span>
+      </div>
+      <h1>请先回答一个小问题</h1>
+      <p class="hint">“小陀螺是谁（回答真实姓名）？”</p>
+      <div class="input-row">
+        <input id="answer" type="text" placeholder="请输入答案，例如：张三" autocomplete="off" />
+        <button id="enterBtn" class="btn primary">进入</button>
+      </div>
+      <p id="gateMsg" class="gate-msg" aria-live="polite"></p>
+      <p class="tiny">提示：答案是两到三个字的中文名哦～</p>
+    </div>
+  </main>
+
+  <!-- 主内容页面 -->
+  <section id="app" class="app hidden" aria-hidden="true">
+    <header class="app-header">
+      <div class="brand">
+        <span class="logo">🌈</span>
+        <h2>给曲云霄的快乐祝福机</h2>
+      </div>
+      <div class="controls">
+        <button id="prevBtn" class="btn ghost">上一条</button>
+        <button id="playBtn" class="btn primary">自动播放</button>
+        <button id="nextBtn" class="btn ghost">下一条</button>
+        <button id="randomBtn" class="btn rainbow">来点惊喜</button>
+      </div>
+    </header>
+
+    <div class="stage">
+      <div class="blessing-card">
+        <div id="typewriter" class="typewriter" aria-live="polite"></div>
+      </div>
+      <div class="ticker">
+        <span>To: 曲云霄 · 山东科技大学 · 大一新启程</span>
+      </div>
+    </div>
+
+    <footer class="app-footer">
+      <div class="tips">小技巧：点击页面任意位置会飘出小爱心哦～</div>
+    </footer>
+  </section>
+
+  <!-- 彩带/烟花画布 -->
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
